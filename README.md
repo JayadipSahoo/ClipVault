@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://jayadipsahoo.github.io/ClipVault/">Website</a> ·
-  <a href="https://github.com/JayadipSahoo/ClipVault/releases/latest/download/ClipVault.zip">Download for Mac</a>
+  <a href="https://github.com/JayadipSahoo/ClipVault/releases/latest/download/ClipVault.dmg">Download for Mac</a>
 </p>
 
 ## Privacy
@@ -34,8 +34,8 @@ Accessibility access is used only to send `⌘V` to the app you are using. Folde
 
 Requires macOS 14 Sonoma or later on Apple Silicon or Intel.
 
-1. Download [`ClipVault.zip`](https://github.com/JayadipSahoo/ClipVault/releases/latest/download/ClipVault.zip).
-2. Unzip it and drag **ClipVault** into **Applications**.
+1. Download [`ClipVault.dmg`](https://github.com/JayadipSahoo/ClipVault/releases/latest/download/ClipVault.dmg).
+2. Open the DMG and drag **ClipVault** onto **Applications**.
 3. Open ClipVault. Because the app isn't notarized by Apple, macOS shows a warning the first time. Click **Done**, then open **System Settings → Privacy & Security** and click **Open Anyway**. On macOS 14 you can Control-click the app and choose **Open**.
 4. Allow access to your screenshot folder when prompted.
 5. Click the ClipVault menu bar icon, choose **Grant Access…**, and enable ClipVault under **Privacy & Security → Accessibility**.
@@ -69,7 +69,7 @@ If you only have the Command Line Tools installed and the build fails on SwiftUI
 SDKROOT=/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk swift test
 ```
 
-Package a release zip:
+Package a release DMG:
 
 ```sh
 scripts/package_release.sh
