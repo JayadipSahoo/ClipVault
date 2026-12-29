@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClipVault — Your private clipboard for Mac</title>
+  <meta name="description" content="ClipVault is a free, open-source clipboard manager for macOS that works entirely offline. No internet connection, no tracking, no automatic updates.">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top"><img src="assets/icon.png" alt="" width="36" height="36">ClipVault</a>
+      <nav aria-label="Main">
+        <a href="#privacy">Privacy</a>
+        <a href="#features">Features</a>
+        <a href="#install">Install</a>
+        <a href="#usage">How to use</a>
+        <a href="https://github.com/JayadipSahoo/ClipVault">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Free and open source for macOS</p>
+        <h1>Your own clipboard.<br>Kept on your Mac.</h1>
+        <p class="lead">ClipVault remembers what you copy and picks up your screenshots automatically. Everything stays on your Mac. The app has no internet connection, no tracking, and no automatic updates.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/JayadipSahoo/ClipVault/releases/latest/download/ClipVault.zip">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download for Mac
+          </a>
+          <a class="btn" href="#install">See setup steps</a>
+        </div>
+        <p class="meta">Version 1.0.0 · macOS 14 Sonoma or later · Apple Silicon and Intel</p>
+      </div>
+
+      <div class="mock" aria-label="Preview of the ClipVault history panel" role="img">
+        <div class="mock-head"><span>Clipboard History</span><span class="dim">4</span></div>
+        <div class="mock-row selected">
+          <div class="thumb shot"></div>
+          <div><b>Screenshot 2026-12-29 at 18.05.12.png</b><small>18:05 <span class="badge">Finder</span></small></div>
+          <span class="trash">🗑</span>
+        </div>
+        <div class="mock-row">
+          <div class="thumb text">≡</div>
+          <div><b>Meeting notes for Thursday</b><small>17:58</small></div>
+        </div>
+        <div class="mock-row">
+          <div class="thumb image"></div>
+          <div><b>Image 1280×720</b><small>17:41</small></div>
+        </div>
+        <div class="mock-row">
+          <div class="thumb text">≡</div>
+          <div><b>https://example.com/project</b><small>17:20</small></div>
+        </div>
+        <div class="mock-foot">↑↓ Select &nbsp; Click/↩ Paste &nbsp; ⌫ Delete &nbsp; esc Close</div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section wrap">
+      <h2>Private by design</h2>
+      <p class="section-lead">Your clipboard can hold personal messages, addresses, and work documents. ClipVault is built so that information never leaves your Mac.</p>
+      <div class="grid three">
+        <article class="card">
+          <h3>No internet connection</h3>
+          <p>ClipVault contains no networking code. It cannot upload, sync, or send your clipboard anywhere.</p>
+        </article>
+        <article class="card">
+          <h3>No automatic updates</h3>
+          <p>There is no updater and no background check-in. The version you install stays exactly as it is.</p>
+        </article>
+        <article class="card">
+          <h3>No tracking or accounts</h3>
+          <p>No analytics, no telemetry, no sign-in, and no third-party libraries inside the app.</p>
+        </article>
+        <article class="card">
+          <h3>History lives in memory</h3>
+          <p>Your copied items are held in memory while ClipVault runs and are cleared when you quit. They are never written to disk.</p>
+        </article>
+        <article class="card">
+          <h3>Passwords are skipped</h3>
+          <p>ClipVault ignores items that password managers mark as concealed or temporary.</p>
+        </article>
+        <article class="card">
+          <h3>Open to inspect</h3>
+          <p>The full source code is public, so anyone can check how ClipVault works or build it themselves.</p>
+        </article>
+      </div>
+      <div class="callout">
+        <h3>Why ClipVault asks for access</h3>
+        <p>A clipboard app needs some access to your Mac to do its job. ClipVault uses that access only for the features you see:</p>
+        <ul>
+          <li><strong>Accessibility</strong> lets ClipVault press <kbd>⌘V</kbd> for you, so an item pastes straight into the app you are using.</li>
+          <li><strong>Screenshot folder access</strong> lets ClipVault notice new screenshots and move a screenshot to the Trash when you delete it from history.</li>
+        </ul>
+        <p>Both are optional. You can turn either one off at any time in System Settings.</p>
+      </div>
+    </section>
+
+    <section id="features" class="section wrap">
+      <h2>Features</h2>
+      <p class="section-lead">Everything ClipVault does, in one place.</p>
+      <div class="grid two">
+        <article class="card">
+          <h3>Clipboard history</h3>
+          <p>Keeps your 50 most recent copies of text and images. Copying the same thing again moves it back to the top.</p>
+        </article>
+        <article class="card">
+          <h3>Floating history panel</h3>
+          <p>Open your history over any app or desktop with <kbd>⌥⇧V</kbd> or from the menu bar. Click an item to paste it.</p>
+        </article>
+        <article class="card">
+          <h3>Quick paste</h3>
+          <p>Press <kbd>⌥V</kbd> anywhere to paste what is currently on your clipboard.</p>
+        </article>
+        <article class="card">
+          <h3>Automatic screenshot capture</h3>
+          <p>Take a screenshot and ClipVault copies it to your clipboard and adds it to history, ready to paste with <kbd>⌥V</kbd>.</p>
+        </article>
+        <article class="card">
+          <h3>Follows your screenshot folder</h3>
+          <p>Uses the save location you chose in macOS, or your Desktop by default, and switches if you change that location.</p>
+        </article>
+        <article class="card">
+          <h3>Recognizes real screenshots</h3>
+          <p>Picks up new PNG, HEIC, and JPG screenshots by name or by macOS screenshot metadata, and waits until each file is fully saved.</p>
+        </article>
+        <article class="card">
+          <h3>Linked Finder deletion</h3>
+          <p>Delete a screenshot from history and its file moves to the Trash too, so old screenshots stop piling up. You can restore them from the Trash.</p>
+        </article>
+        <article class="card">
+          <h3>Finder badge</h3>
+          <p>Screenshot entries show a small Finder badge. Hover over it to see where the file is saved.</p>
+        </article>
+        <article class="card">
+          <h3>Works even if the file is gone</h3>
+          <p>If you move or delete a screenshot in Finder, its history entry keeps the image and can still be pasted.</p>
+        </article>
+        <article class="card">
+          <h3>Keyboard and mouse control</h3>
+          <p>Use the arrow keys to move through history, <kbd>↩</kbd> to paste, and <kbd>⌫</kbd> or the trash button to delete.</p>
+        </article>
+        <article class="card">
+          <h3>Menu bar settings</h3>
+          <p>Turn screenshot auto-copy and linked Finder deletion on or off. Both start on, and your choices are remembered.</p>
+        </article>
+        <article class="card">
+          <h3>Clear history</h3>
+          <p>Empty the whole history in one click. Clearing history leaves your screenshot files where they are.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="install" class="section wrap">
+      <h2>Install ClipVault</h2>
+      <p class="section-lead">Setup takes about a minute.</p>
+      <ol class="steps">
+        <li>
+          <h3>Download the app</h3>
+          <p>Click <a href="https://github.com/JayadipSahoo/ClipVault/releases/latest/download/ClipVault.zip">Download for Mac</a> to get <code>ClipVault.zip</code>.</p>
+        </li>
+        <li>
+          <h3>Move it to Applications</h3>
+          <p>Open your Downloads folder and double-click <code>ClipVault.zip</code> if it hasn't unzipped already. Drag <strong>ClipVault</strong> into your <strong>Applications</strong> folder.</p>
+        </li>
+        <li>
+          <h3>Open it for the first time</h3>
+          <p>Double-click ClipVault in Applications. ClipVault is an independent app that isn't notarized by Apple, so macOS will warn you the first time. Click <strong>Done</strong>, then go to <strong>System Settings → Privacy &amp; Security</strong>, scroll down, and click <strong>Open Anyway</strong>. On macOS 14 you can also Control-click the app and choose <strong>Open</strong>.</p>
+        </li>
+        <li>
+          <h3>Allow your screenshot folder</h3>
+          <p>When macOS asks whether ClipVault can access your Desktop or Documents folder, click <strong>Allow</strong> so it can find new screenshots.</p>
+        </li>
+        <li>
+          <h3>Turn on Accessibility for pasting</h3>
+          <p>Click the clipboard icon in the menu bar, choose <strong>Grant Access…</strong>, and switch on <strong>ClipVault</strong> in <strong>System Settings → Privacy &amp; Security → Accessibility</strong>.</p>
+        </li>
+        <li>
+          <h3>Start copying</h3>
+          <p>Copy some text or take a screenshot with <kbd>⌘⇧4</kbd>. Press <kbd>⌥⇧V</kbd> to see it in your history.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="usage" class="section wrap">
+      <h2>How to use it</h2>
+      <div class="grid two">
+        <div class="card">
+          <h3>Shortcuts</h3>
+          <dl class="keys">
+            <div><dt><kbd>⌥V</kbd></dt><dd>Paste the current clipboard</dd></div>
+            <div><dt><kbd>⌥⇧V</kbd></dt><dd>Open or close history</dd></div>
+            <div><dt><kbd>↑</kbd> <kbd>↓</kbd></dt><dd>Move through history</dd></div>
+            <div><dt><kbd>↩</kbd></dt><dd>Paste the selected item</dd></div>
+            <div><dt><kbd>⌫</kbd></dt><dd>Delete the selected item</dd></div>
+            <div><dt><kbd>esc</kbd></dt><dd>Close history</dd></div>
+          </dl>
+        </div>
+        <div class="card">
+          <h3>From the menu bar</h3>
+          <ul class="plain">
+            <li><strong>Open Clipboard History</strong> shows the floating panel.</li>
+            <li><strong>Auto-copy new screenshots to clipboard</strong> controls screenshot capture.</li>
+            <li><strong>Also delete file from Finder when deleting screenshot from history</strong> controls linked deletion.</li>
+            <li><strong>Clear History</strong> empties the list.</li>
+            <li><strong>Quit</strong> closes ClipVault.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>Does ClipVault send my data anywhere?</summary>
+          <p>No. The app has no code for connecting to the internet, and your history is only kept in memory on your Mac.</p>
+        </details>
+        <details>
+          <summary>Will ClipVault update itself?</summary>
+          <p>No. ClipVault never checks for or downloads updates. If you ever want a newer version, you download it yourself from this page.</p>
+        </details>
+        <details>
+          <summary>An item is copied but doesn't paste. What should I do?</summary>
+          <p>Make sure ClipVault is switched on in System Settings → Privacy &amp; Security → Accessibility. Without that access, the item is still copied and you can press <kbd>⌘V</kbd> yourself.</p>
+        </details>
+        <details>
+          <summary>My screenshots aren't showing up.</summary>
+          <p>Check that auto-copy is on in the menu bar and that the folder shown under it is where macOS saves your screenshots. Also allow ClipVault in System Settings → Privacy &amp; Security → Files &amp; Folders.</p>
+        </details>
+        <details>
+          <summary>How do I start ClipVault when I log in?</summary>
+          <p>Add ClipVault in System Settings → General → Login Items.</p>
+        </details>
+        <details>
+          <summary>How do I uninstall ClipVault?</summary>
+          <p>Quit it from the menu bar and move ClipVault from Applications to the Trash.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <div class="download-band">
+        <img src="assets/icon.png" alt="" width="88" height="88">
+        <div>
+          <h2>Get ClipVault</h2>
+          <p>Free for macOS 14 or later.</p>
+        </div>
+        <a class="btn primary" href="https://github.com/JayadipSahoo/ClipVault/releases/latest/download/ClipVault.zip">Download for Mac</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>ClipVault · Open source under the MIT License</span>
+    <span><a href="https://github.com/JayadipSahoo/ClipVault">Source code</a> · <a href="https://github.com/JayadipSahoo/ClipVault/releases">Releases</a></span>
+  </footer>
+</body>
+</html>
